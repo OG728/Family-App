@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Board</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Family Board</h1>
+    <p>Shared tools for your home network</p>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>Grocery List</h2>
+      <form id="grocery-form" class="row">
+        <input id="grocery-input" type="text" placeholder="Add grocery item" required />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="grocery-list" class="list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Chore Tracker</h2>
+      <form id="chore-form" class="stack">
+        <input id="chore-input" type="text" placeholder="Add chore" required />
+        <input id="chore-assignee" type="text" placeholder="Who is assigned? (optional)" />
+        <button type="submit">Add Chore</button>
+      </form>
+      <ul id="chore-list" class="list"></ul>
+    </section>
+
+    <section class="card card-wide">
+      <h2>Family Notes</h2>
+      <form id="note-form" class="stack">
+        <input id="note-author" type="text" placeholder="Name (optional)" />
+        <textarea id="note-message" rows="3" placeholder="Write an update..." required></textarea>
+        <button type="submit">Post</button>
+      </form>
+      <ul id="note-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

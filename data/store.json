@@ -1,0 +1,27 @@
+{
+  "groceries": [
+    {
+      "id": "sample-grocery-1",
+      "text": "Milk",
+      "done": false,
+      "createdAt": "2026-03-01T00:00:00.000Z"
+    }
+  ],
+  "chores": [
+    {
+      "id": "1772404487895-2uhm4i",
+      "text": "Wash dishes",
+      "assignee": "Rudra",
+      "done": false,
+      "createdAt": "2026-03-01T22:34:47.895Z"
+    },
+    {
+      "id": "sample-chore-1",
+      "text": "Take out trash",
+      "assignee": "Anyone",
+      "done": false,
+      "createdAt": "2026-03-01T00:00:00.000Z"
+    }
+  ],
+  "notes": []
+}
